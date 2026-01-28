@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>tic tac toe ai – minimax</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+
+        #board {
+            display: grid;
+            grid-template-columns: repeat(3, 100px);
+            gap: 5px;
+            justify-content: center;
+            margin: 20px auto;
+        }
+
+        .cell {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            font-size: 48px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cell:hover {
+            background-color: #ddd;
+        }
+
+        #status, #timer, #score {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>tic tac toe ai (minimax)</h1>
+
+<div id="timer">Time Left: 60s</div>
+<div id="score">Human: 0 | AI: 0</div>
+
+<div id="board">
+    <div class="cell" id="0" onclick="humanTurn(0)"></div>
+    <div class="cell" id="1" onclick="humanTurn(1)"></div>
+    <div class="cell" id="2" onclick="humanTurn(2)"></div>
+    <div class="cell" id="3" onclick="humanTurn(3)"></div>
+    <div class="cell" id="4" onclick="humanTurn(4)"></div>
+    <div class="cell" id="5" onclick="humanTurn(5)"></div>
+    <div class="cell" id="6" onclick="humanTurn(6)"></div>
+    <div class="cell" id="7" onclick="humanTurn(7)"></div>
+    <div class="cell" id="8" onclick="humanTurn(8)"></div>
+</div>
+
+<div id="status">Your Turn (X)</div>
+
+<button onclick="resetGame()">Restart Game</button>
+
+<script src="script.js"></script>
+</body>
+</html>
